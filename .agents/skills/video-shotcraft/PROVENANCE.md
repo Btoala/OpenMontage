@@ -27,4 +27,6 @@
 Read for network access, process launches, install hooks and hidden characters. The renderable
 demos use neither network nor filesystem. `sfx-source.py` contacts Freesound only and runs
 `ffmpeg`/`ffprobe`. The non-texture demos bundle with this repo's Remotion 4.0.484 and React 18.
-Rendered output was not checked.
+One mid-point frame of each of the 137 demos that need no page screenshots was rendered: no errors,
+no blank frames. Motion was not checked, and the 13 demos that need your own screenshots were not
+rendered.
